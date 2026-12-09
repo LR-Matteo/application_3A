@@ -6,7 +6,10 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "duckdb>=2.0.0",
+<<<<<<< HEAD
     "fastapi>=0.162.0",
+=======
+>>>>>>> 7f6eb6d7e6a2f8a9f75001f22d1f401100eb60b8
     "geopandas>=1.2.0",
     "lightgbm>=4.7.0",
     "matplotlib>=3.11.2",
@@ -16,9 +19,17 @@ dependencies = [
     "requests>=2.34.2",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
+<<<<<<< HEAD
     "skops>=0.16.0",
     "skore>=0.28.0",
     "uvicorn>=0.54.0",
+=======
+<<<<<<< HEAD
+    "skops>=0.16.0",
+=======
+>>>>>>> 198b50e5732e291948b72de036729055f91fee1c
+    "skore>=0.28.0",
+>>>>>>> 7f6eb6d7e6a2f8a9f75001f22d1f401100eb60b8
 ]
 
 [dependency-groups]

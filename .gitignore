@@ -4,4 +4,11 @@ __pycache__/
 /data/
 *.parquet
 .venv/
+<<<<<<< HEAD
 model.skops
+=======
+<<<<<<< HEAD
+model.skops
+=======
+>>>>>>> 198b50e5732e291948b72de036729055f91fee1c
+>>>>>>> 7f6eb6d7e6a2f8a9f75001f22d1f401100eb60b8
