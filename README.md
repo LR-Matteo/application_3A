@@ -47,4 +47,6 @@ uvx pre-commit install
 * Données agrégées Filosofi récupérées depuis l'API Melodi de l'Insee
 
 
+
+
 [![Python package](https://github.com/LR-Matteo/application_3A/actions/workflows/test.yaml/badge.svg)](https://github.com/LR-Matteo/application_3A/actions/workflows/test.yaml)
