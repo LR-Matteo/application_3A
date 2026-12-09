@@ -45,3 +45,6 @@ uvx pre-commit install
 * Données DVF récupérées et simplifiées de https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres
 * Données carroyées Filosofi: https://www.data.gouv.fr/datasets/revenus-pauvrete-et-niveau-de-vie-donnees-carroyees-2019-et-2021-dispositif-fichier-localise-social-et-fiscal-filosofi
 * Données agrégées Filosofi récupérées depuis l'API Melodi de l'Insee
+
+
+[![Python package](https://github.com/LR-Matteo/application_3A/actions/workflows/test.yaml/badge.svg)](https://github.com/LR-Matteo/application_3A/actions/workflows/test.yaml)
