@@ -27,6 +27,7 @@ Lancer ensuite la chaîne de traitement:
 ```bash
 uv run main.py
 ```
+<<<<<<< HEAD
 
 ## Contribuer
 
@@ -36,6 +37,8 @@ Avant chaque _commit_, un _hook_ `pre-commit` vérifie le code avec `ruff`
 ```bash
 uvx pre-commit install
 ```
+=======
+>>>>>>> c1bd1c6055c0b12f11ca1c2bc003579b1a0f10e0
 
 ## Sources utilisées
 
