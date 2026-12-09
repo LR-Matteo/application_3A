@@ -27,4 +27,4 @@ jobs:
         uses: docker/build-push-action@v7
         with:
           push: true
-          tags: MattLR35/application:latest
+          tags: mattlr35/application:latest
