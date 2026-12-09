@@ -25,7 +25,10 @@ dependencies = [
     { name = "requests" },
     { name = "scikit-learn" },
     { name = "seaborn" },
+<<<<<<< HEAD
     { name = "skops" },
+=======
+>>>>>>> 198b50e5732e291948b72de036729055f91fee1c
     { name = "skore" },
 ]
 
@@ -46,7 +49,10 @@ requires-dist = [
     { name = "requests", specifier = ">=2.34.2" },
     { name = "scikit-learn", specifier = ">=1.9.1" },
     { name = "seaborn", specifier = ">=0.13.2" },
+<<<<<<< HEAD
     { name = "skops", specifier = ">=0.16.0" },
+=======
+>>>>>>> 198b50e5732e291948b72de036729055f91fee1c
     { name = "skore", specifier = ">=0.28.0" },
 ]
 
@@ -923,6 +929,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "prettytable"
 version = "3.18.0"
 source = { registry = "https://pypi.org/simple" }
@@ -935,6 +942,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 198b50e5732e291948b72de036729055f91fee1c
 name = "pydot"
 version = "4.0.1"
 source = { registry = "https://pypi.org/simple" }
@@ -1319,6 +1328,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "skops"
 version = "0.16.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1335,6 +1345,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 198b50e5732e291948b72de036729055f91fee1c
 name = "skore"
 version = "0.28.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1456,6 +1468,7 @@ sdist = { url = "https://files.pythonhosted.org/packages/ca/b7/4c0f736ca824b3a25
 wheels = [
     { url = "https://files.pythonhosted.org/packages/3d/b2/93faaab7962e2aa8d6e174afb6f76be2ca0ce89fde14d3af835acebcaa59/uuid6-2025.0.1-py3-none-any.whl", hash = "sha256:80530ce4d02a93cdf82e7122ca0da3ebbbc269790ec1cb902481fa3e9cc9ff99", size = 6979, upload-time = "2025-07-04T18:30:34.001Z" },
 ]
+<<<<<<< HEAD
 
 [[package]]
 name = "wcwidth"
@@ -1492,3 +1505,5 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/4e/cc/7eeb28059186cae72a770df79e744f232ef068192a5a588b718473e35bb4/wcwidth-0.9.4-cp315-cp315t-win_arm64.whl", hash = "sha256:2cca7b5d0b9d0ae49068d3ce806e965326a987f555b62eaa322223396e10d01b", size = 605198, upload-time = "2026-10-24T18:11:33.75Z" },
     { url = "https://files.pythonhosted.org/packages/6f/0c/309b1813b230d1dbbd6f2c2ab2bb21ef68992358977605d9ef289bbfedcc/wcwidth-0.9.4-py3-none-any.whl", hash = "sha256:901eace6d2dd25ebb917d0ce5db18e5c537e1504c905cf32f0d006c12098b05d", size = 301806, upload-time = "2026-10-24T18:10:52.651Z" },
 ]
+=======
+>>>>>>> 198b50e5732e291948b72de036729055f91fee1c

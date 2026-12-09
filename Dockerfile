@@ -9,6 +9,12 @@ ENV UV_NO_DEV=1
 COPY pyproject.toml .
 RUN uv sync
 
+<<<<<<< HEAD
 COPY train.py .
 COPY src ./src
 CMD ["uv", "run", "train.py"]
+=======
+COPY main.py .
+COPY src ./src
+CMD ["uv", "run", "main.py"]
+>>>>>>> 198b50e5732e291948b72de036729055f91fee1c

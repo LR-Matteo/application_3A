@@ -15,7 +15,10 @@ dependencies = [
     "requests>=2.34.2",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
+<<<<<<< HEAD
     "skops>=0.16.0",
+=======
+>>>>>>> 198b50e5732e291948b72de036729055f91fee1c
     "skore>=0.28.0",
 ]
 
