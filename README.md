@@ -88,4 +88,5 @@ uvx pre-commit install
 
 
 
+
 [![Python package](https://github.com/LR-Matteo/application_3A/actions/workflows/test.yaml/badge.svg)](https://github.com/LR-Matteo/application_3A/actions/workflows/test.yaml)
